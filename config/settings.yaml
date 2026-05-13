@@ -1,0 +1,22 @@
+app:
+  host: "127.0.0.1"
+  port: 8000
+  log_level: "info"
+  reload: false
+
+fastf1:
+  cache_dir: "data/raw"
+  default_season: 2024
+
+database:
+  path: "data/f1_strategy.db"
+
+vector_store:
+  path: "data/embeddings/regulations.db"
+  chunk_size: 512
+  chunk_overlap: 64
+  top_k: 5
+
+websocket:
+  ping_interval: 20
+  max_connections: 10

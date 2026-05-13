@@ -1,0 +1,23 @@
+monte_carlo:
+  n_simulations: 10000
+  random_seed: 42
+  # Lap time noise model (seconds)
+  lap_time_std_dev: 0.35
+  safety_car_probability: 0.18
+  vsc_probability: 0.12
+
+pit_stop:
+  stationary_time_mean: 2.4    # seconds
+  stationary_time_std: 0.15
+  in_lap_delta: 18.5
+  out_lap_delta: 19.2
+
+strategy:
+  max_pit_stops: 3
+  min_stint_laps: 5
+  undercut_window_laps: 3
+  overcut_window_laps: 5
+
+tracks:
+  default_total_laps: 57
+  pit_lane_time_loss: 22.0

@@ -1,0 +1,17 @@
+model:
+  path: "data/models/mistral-7b-instruct-v0.2.Q4_K_M.gguf"
+  context_length: 4096
+  max_tokens: 512
+  temperature: 0.2
+  top_p: 0.9
+  repeat_penalty: 1.1
+
+# Metal GPU acceleration (macOS Apple Silicon)
+metal:
+  enabled: true
+  gpu_layers: -1        # -1 = offload all layers; set to 0 for CPU-only
+
+# Embedding model for RAG
+embedding:
+  model_path: "data/models/nomic-embed-text-v1.5.Q4_K_M.gguf"
+  n_threads: 8
